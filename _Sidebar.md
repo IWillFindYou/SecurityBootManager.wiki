@@ -15,4 +15,5 @@
 ### REFERENCES
 1. [iPXE](http://ipxe.org)
 2. [iPXE forum](http://forum.ipxe.org)
-3. [ipxe docs]() 
+3. [iPXE docs](http://dox.ipxe.org/files.html)
+4. [gPXE](http://etherboot.org/wiki/index.php) 
