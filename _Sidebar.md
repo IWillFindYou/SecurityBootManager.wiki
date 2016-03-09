@@ -9,3 +9,10 @@
 2. [[Grub 시작 문자열 구성 변경 및 함수 호출 스택]]
 3. [[Configuring Authentication Types on IEEE 802.11]]
 4. [[iPXE 소스 분석]]
+
+----
+
+### REFERENCES
+1. [iPXE](http://ipxe.org)
+2. [iPXE forum](http://forum.ipxe.org)
+3. [ipxe docs]() 
