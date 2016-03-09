@@ -1,1 +1,1 @@
-Welcome to the SecurityBootManager wiki!
+## SecurityBootManager
