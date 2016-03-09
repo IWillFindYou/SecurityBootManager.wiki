@@ -1,6 +1,9 @@
 ### Guide
 1. [[Grub 설치 전 환경 구축]]
 2. [[compile&run diskmode]]
+
+----
+
 ### ANALYSIS
 1. [[learning gPXE]]
 2. [[Grub 시작 문자열 구성 변경 및 함수 호출 스택]]
